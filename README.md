@@ -58,12 +58,12 @@ curl http://localhost:8080/api/records
 curl "http://localhost:8080/api/records/best?swimmerId=1&style=Libre"
 ```
 
-## Qué demuestra
+## Decisiones técnicas
 
 - Diseño REST básico.
 - Separación por capas: controller, repository, service, model y dto.
 - Validación de entrada.
-- Uso de Java moderno.
+- Uso de Java.
 - Testing unitario de lógica de negocio.
 
 ## Mejoras para v2
