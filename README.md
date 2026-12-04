@@ -1,7 +1,5 @@
 # SwimTrack API
 
-API REST en Java 21 + Spring Boot para gestionar nadadores y marcas de natación.
-
 API REST para gestionar nadadores, registrar sus marcas y consultar sus mejores tiempos por estilo. El proyecto nace de mi experiencia en la natación de competición y de mi interés por el desarrollo backend con Java y Spring Boot.
 
 ## Stack
